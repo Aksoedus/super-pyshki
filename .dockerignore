@@ -1,0 +1,27 @@
+# Allow only build inputs. Never send project runtime data to the Docker daemon.
+**
+!backend/
+!backend/**
+!frontend/
+!frontend/**
+!infra/
+!infra/**
+!compose.yaml
+!Dockerfile
+!amvera.yml
+!requirements.txt
+!.dockerignore
+**/.env
+**/.env.*
+**/.local
+**/.venv
+**/__pycache__
+**/*.pyc
+**/.pytest_cache
+**/*.db
+**/*.db-*
+**/*.sqlite*
+**/*.dpapi
+**/*.pem
+**/*.key
+frontend/dist
